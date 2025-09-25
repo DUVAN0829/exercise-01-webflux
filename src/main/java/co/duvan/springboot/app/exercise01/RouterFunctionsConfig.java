@@ -21,7 +21,6 @@ public class RouterFunctionsConfig {
                 .andRoute(PUT("/products/{id}"), controller::update)
                 .andRoute(DELETE("/products/{id}"), controller::remove);
 
-
     }
 
 }
